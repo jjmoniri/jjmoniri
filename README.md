@@ -13,7 +13,7 @@ My 2026 sole-author preprint asks how much ranked set sampling helps when estima
 
 ## Code
 
-The R package `semirss` and the simulation scripts behind the preprint will be released here.
+- [semirss](https://github.com/jjmoniri/semirss): the R package, simulation scripts and saved results behind the preprint (MIT licence; archived on Zenodo, [DOI 10.5281/zenodo.25546328](https://doi.org/10.5281/zenodo.25546328))
 
 ## Tools
 
